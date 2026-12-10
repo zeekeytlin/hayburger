@@ -167,7 +167,7 @@ systemTheme.addEventListener("change", event => {
 
             const total = 499 * quantity;
 
-            const recipient = "shop@Hayburger.com";
+            const recipient = "orders@hayburger142.com";
 
             const emailSubject = encodeURIComponent("Order Details");
 
@@ -220,7 +220,7 @@ systemTheme.addEventListener("change", event => {
 
             }
 
-            const recipient = "hello@hayburger.com";
+            const recipient = "hello@hayburger142.com";
 
             const emailSubject = encodeURIComponent(subject);
 
